@@ -4,7 +4,7 @@
 - **奖励**：$175 USDC（第 1 名 $35，按名次分档付到前 50 名）
 - **截止**：2026-12-07 20:00（北京时间 CST）/ 2026-12-07T12:00:00Z
 - **仓库**：https://github.com/xiaobao107641273-art/space-exploration-game
-- **提交 commit**：1c6af43e518ad5030806a27c0a77bfd7b1f27b11（已推送到 main，GitHub 页面 200）
+- **提交 commit**：f8cacd80c9a71e839370e4efa687466de8c5e230（main 最新；游戏内容 commit 1c6af43e518ad5030806a27c0a77bfd7b1f27b11，其上仅追加了本 STATUS.md）
 - **状态**：待确认（作品已完成并通过自检，停在提交前，等 Roland 在主聊天确认后由主聊天提交）
 
 ## 做了什么
@@ -37,7 +37,7 @@
 
 1. **bundle**：`bundle --dry-run` 已确认能发现两个会话（主会话 60923d73… 19 turns + 本子代理会话 e694b4d8… 119 turns / 407 行）；但写 bundle 还缺运行记录的 prompt——需主聊天以 `--prompt-file` 提供 Roland 的原话 + `--prompt-origin scheduled` + `--prompt-via` 说明定时任务，并附 `--muse-usage`（usage 行须等本子代理 run 结束后由主聊天用 agent_id 60923d73… 与 e694b4d8… 从 muse.db 导出再附加）。bundle 已验证可用的参数：`--provider meta --model muse-spark-1.3 --effort default --mcp none`。
 2. 用该 bundle 跑 `node cli/makefun.mjs check --kit . --repo <仓库> --transcripts transcripts.tar.gz`，确认 transcript gate 通过后再提交。
-3. 提交命令（仅作记录，**不要**由子代理执行）：`node cli/makefun.mjs submit --competition best-space-exploration-game-20261204-1200 --repo-url https://github.com/xiaobao107641273-art/space-exploration-game --commit 1c6af43e518ad5030806a27c0a77bfd7b1f27b11 --title "Starfall Expedition" --bundle transcripts.tar.gz --keypair <钱包>`。
+3. 提交命令（仅作记录，**不要**由子代理执行）：`node cli/makefun.mjs submit --competition best-space-exploration-game-20261204-1200 --repo-url https://github.com/xiaobao107641273-art/space-exploration-game --commit f8cacd80c9a71e839370e4efa687466de8c5e230 --title "Starfall Expedition" --bundle transcripts.tar.gz --keypair <钱包>`。
 
 ## 环境备注
 
